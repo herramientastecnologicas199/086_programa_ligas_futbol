@@ -1,0 +1,6 @@
+/database/*.sqlite
+/database/*.sqlite-wal
+/database/*.sqlite-shm
+/storage/uploads/**
+!/storage/uploads/.gitkeep
+/storage/error.log
