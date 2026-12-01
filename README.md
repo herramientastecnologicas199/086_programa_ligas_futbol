@@ -19,8 +19,8 @@ La base nueva ya trae dos torneos, nóminas, carnés, fixture, resultados, tarje
 | Usuario | Clave | Qué ve |
 | --- | --- | --- |
 | `admin` | `Admin123!` | Todo |
-| `carla` | `Carla2026` | Nóminas, verificación y carnés |
-| `mesa` | `Mesa2026` | Resultados, sanciones y estadísticas |
+| `carla` | `Carla123` | Nóminas, verificación y carnés |
+| `mesa` | `mesa123` | Resultados, sanciones y estadísticas |
 | `pnorte` | `Norte2026` | Nómina de Deportivo Norte |
 | `msur` | `Sur2026` | Nómina de Real del Sur |
 
